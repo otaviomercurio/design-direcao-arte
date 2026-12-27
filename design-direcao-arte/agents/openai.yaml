@@ -1,0 +1,14 @@
+interface:
+  display_name: Direção de Arte e Design
+  short_description: Design estratégico, criativo e revisão profissional
+  default_prompt: Use $design-direcao-arte para criar e revisar este projeto visual
+    com direção de arte profissional.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
