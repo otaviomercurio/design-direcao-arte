@@ -1,11 +1,23 @@
 ---
 name: design-direcao-arte
-description: Criar, dirigir, adaptar e revisar design gráfico, identidades, marcas, campanhas, anúncios, carrosséis, cartazes, capas, impressos, vitrines, lojas, apresentações, mockups, cenas e roteiros visuais. Usar também para criticar ou aprimorar hierarquia, composição, tipografia, cor, fotografia, fidelidade de produto e acabamento com IA. Em edição pontual, preservar a composição e os ativos fora do escopo pedido.
+description: Ao mencionar Direção de Arte e Design, carregar a skill e aplicar o método até verificar a entrega. Criar, dirigir, adaptar e revisar design gráfico, identidades, marcas, campanhas, anúncios, carrosséis, cartazes, capas, impressos, vitrines, lojas, apresentações, mockups, cenas e roteiros visuais. Usar também para criticar ou aprimorar hierarquia, composição, tipografia, cor, fotografia, fidelidade de produto e acabamento com IA. Em edição pontual, preservar a composição e os ativos fora do escopo pedido.
 ---
 
 # Direção de Arte e Design
 
 ## Começar pela peça em uso
+
+**Ao receber a menção, execute o método sem pedir que o usuário o repita.** Leia esta orientação, [Revisão](references/revisao.md) e as seções da tarefa indicadas abaixo. Confirme em uma frase o que abriu e para qual trabalho. Indique lacunas de acesso.
+
+1. **Confira a origem.** Veja o pedido, a peça vigente e os arquivos aprovados. Defina o protagonista e o que deve permanecer intacto. Se o pedido for só crítica, entregue o diagnóstico. Em ajuste pontual ou adaptação com direção definida, pule os estudos e vá ao passo 4.
+2. **Na criação aberta, desenhe antes de finalizar.** Leia [Marca](references/marca.md) e [Direção de imagem](references/execucao.md). Em [institucional](references/marca.md#dirigir-uma-publicação-institucional), expresse a ideia da marca sem transformar o post em oferta ou inventar bastidores. Para produto, confira [a variante](references/comercio.md#proteger-a-realidade-do-produto). Faça dois miniestudos visuais com gestos distintos e o texto real, se houver. Abra-os juntos na mesma escala. Descrições, prompts e simples trocas de cor não bastam.
+3. **Escolha a direção.** Antes do acabamento, registre qual estudo comunica melhor o tema e por quê. Defina o gesto, a relação do título com a cena, tipografia por função, cores, escala e margens. Se nenhum funcionar, redesenhe antes de produzir.
+4. **Execute em cópia.** Produza a peça, exporte e reabra a própria saída a 100% e no tamanho de uso. Para celular, confira também uma prévia com cerca de 360 px de largura. Compare com a origem, inclusive fora do ajuste. Em cada recorte avaliado, confira a assinatura na escala de uso. Meça a área de proteção nos quatro lados e compare tamanho e folgas com os mínimos do manual, se houver.
+5. **Corrija e reteste.** Reprove desvios decisivos de escopo, fidelidade, expressividade ou hierarquia. Corrija a causa, reexporte e reveja detalhe e conjunto. Sem prova indispensável, não libere como final.
+
+Quando houver pasta de trabalho, guarde separadamente os estudos, a escolha e a prévia de conferência. Registre em nota curta cada seção aplicada pelo subtítulo, a decisão e a evidência na peça. Um ajuste simples cabe em uma linha. Entregue só o solicitado e relate apenas verificações realizadas.
+
+### Conferir contexto e escopo
 
 1. Abrir o pedido vigente e os arquivos fornecidos. **Ver o trabalho atual antes de criar**. Em correção pontual, confirmar a fonte, mudar em cópia só o trecho pedido, conferir as demais ocorrências e rever a saída. Nos demais casos, percorrer a sequência, loja ou coleção pertinente no contexto autorizado. Buscar manual, matrizes e aplicações aprovadas da própria marca. Distinguir referência, versão rejeitada, rascunho, publicado e aprovado. Se faltar fonte essencial, dizer o que impede conferir. Avançar nas decisões independentes.
 2. Definir para quem se desenha, em qual suporte, sob quais condições de leitura e o que alguém precisa reconhecer, sentir, escolher ou fazer. Identificar o erro mais caro. Registrar os formatos pedidos, o conteúdo obrigatório, os elementos protegidos, a evidência de cada fato e a liberdade de criação. Tratar divergências entre legenda, imagem, manual, cadastro e destino antes de multiplicar versões.
@@ -36,7 +48,7 @@ Para investigar um exemplo ou sua procedência, buscar por termo no editor ou pe
 - **Em campanha de produto, fazer o próprio item mover a ideia.** Procurar uma propriedade verdadeira que determine o gesto, o recorte, a luz ou a posição das letras. Sem explicar a imagem, verificar o que parece estar à venda. Se o cenário, o efeito ou a marca assumirem esse papel, corrigir hierarquia e encenação. Contar aplicações da marca não mede o destaque que recebem.
 - Testar a leitura em massas e com o texto real antes de polir. Definir a entrada, a relação entre os elementos, o detalhe que sustenta a mensagem e a saída. Perguntar a quem a peça parece se dirigir. Justificar a voz do título pelo público e pela ideia. Tratar convenções como hipóteses. Preservar ambiguidade deliberada apenas onde a identificação essencial sobrevive.
 - Trabalhar em cópia. Escolher o meio conforme fidelidade e editabilidade exigidas. Manter texto, marca, foto de produto e dados nos ativos corretos. Separar o cenário gerado dos elementos que devem ficar exatos. Conferir cada resultado visualmente. Não substituir uma matriz válida por aproximação gerada.
-- Prever cedo o formato mais restritivo, o texto mais longo e o fundo mais adverso. Recompor quando o recorte apagar a relação central. Usar os medidores locais de [enquadramento](scripts/enquadramento.py) e [contraste](scripts/contraste.py) se houver dados adequados. Os cálculos testam hipóteses específicas.
+- Prever cedo o formato mais restritivo, o texto mais longo e o fundo mais adverso. Recompor quando o recorte apagar a relação central. Usar os medidores locais de [enquadramento](scripts/enquadramento.py) e [contraste](scripts/contraste.py) se houver dados adequados. Os cálculos testam hipóteses específicas. Execute os medidores na pasta da skill quando os arquivos estiverem disponíveis. Se só puder ler os guias na nuvem, meça diretamente na peça com as ferramentas disponíveis e registre o método e os limites. Não abra arquivos `.py` como guias.
 
 ## Verificar antes de entregar
 

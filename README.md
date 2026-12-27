@@ -34,9 +34,13 @@ Veja `oclusao_pct` no primeiro item de `essenciais`. Ele começa em 60. Troque a
 
 Em um aplicativo compatível com Agent Skills, use o diretório de skills indicado pelo aplicativo. No Codex, também é possível instalar a pasta em um ambiente isolado de teste. Copie só a pasta `design-direcao-arte` para o diretório de skills reconhecido por esse ambiente. Mantenha `agents/`, `assets/`, `references/` e `scripts/` junto de `SKILL.md`. Deixe `README.md`, `CHANGELOG.md`, `TERMOS-DE-USO.md`, `SHA256SUMS` e `tests/` fora da skill. Se o nome já existir, use um ambiente vazio.
 
-Recarregue a lista de skills, ou abra nova conversa, e confirme a entrada “Começar pela peça em uso”. Solicite explicitamente: **Use a minha skill design-direcao-arte.** Em seguida descreva o objetivo, o formato, a marca, o público e as restrições. Não depende de conta de loja ou de serviços pagos.
+No aplicativo que oferece menções, selecione **@Direção de Arte e Design** e descreva a peça. Se o aplicativo usa o nome da pasta para invocar uma skill, use **design-direcao-arte**. Inclua os arquivos vigentes e diga o que deve permanecer igual. A orientação reúne as etapas de trabalho para que você possa se concentrar no pedido.
 
-Exemplo: “Use a minha skill design-direcao-arte. Crie um banner quadrado de uma coleção de decoração contemporânea. Explore duas ideias visuais, recomende uma e confira legibilidade e contraste.”
+> @Direção de Arte e Design Crie um cartaz para a mostra de cerâmica do ateliê. Quero destacar o gesto de modelar. Use a identidade e os dados do convite anexo. Entregue a arte em PNG vertical.
+
+Em criação aberta, a orientação pede dois estudos visuais, uma escolha e a conferência do arquivo exportado. Um ajuste pontual preserva o restante da peça e dispensa estudos. Basta pedir, por exemplo, “Mova a data para o alinhamento do título, mantendo todo o resto”.
+
+A execução depende das ferramentas do aplicativo e do acesso aos arquivos. A menção sozinha não comprova a leitura. A entrada atual inclui “Corrija e reteste” em “Começar pela peça em uso”. Em caso de versão antiga, atualize a lista de skills ou abra uma conversa nova.
 
 Consulte [termos de uso](TERMOS-DE-USO.md).
 
